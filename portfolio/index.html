@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wajiu Bello Olarewaju — Software Engineer</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-code">&lt;/&gt;</span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+      <span class="loader-text">Initializing Portfolio…</span>
+    </div>
+  </div>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- ░░ NAV ░░ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">{</span>WBO<span class="logo-bracket">}</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ MOBILE MENU ░░ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ░░ HERO ░░ -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+
+      <!-- Profile Picture -->
+      <div class="profile-wrapper">
+        <div class="profile-ring"></div>
+        <div class="profile-ring ring-2"></div>
+        <div class="profile-pic" id="profilePic">
+          <img id="profileImg" src="" alt="Wajiu Bello" />
+          <div class="profile-placeholder" id="profilePlaceholder">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 12C14.7614 12 17 9.76142 17 7C17 4.23858 14.7614 2 12 2C9.23858 2 7 4.23858 7 7C7 9.76142 9.23858 12 12 12Z" fill="currentColor" opacity="0.4"/>
+              <path d="M12 14C7.58172 14 4 17.5817 4 22H20C20 17.5817 16.4183 14 12 14Z" fill="currentColor" opacity="0.4"/>
+            </svg>
+          </div>
+          <label class="upload-overlay" for="photoInput" title="Upload Photo">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 16L12 8M12 8L9 11M12 8L15 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M3 15C3 18.866 6.13401 22 10 22H14C17.866 22 21 18.866 21 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M16 6C16 3.79086 14.2091 2 12 2C9.79086 2 8 3.79086 8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            Upload Photo
+          </label>
+          <input type="file" id="photoInput" accept="image/*" hidden />
+        </div>
+      </div>
+
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Wajiu Bello <span class="name-highlight">Olarewaju</span></h1>
+      <div class="hero-title">
+        <span class="title-prefix">&gt;&nbsp;</span>
+        <span id="typedText"></span><span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-bio">
+        Results-driven software engineer specializing in scalable, high-performance backend systems.
+        6+ years building solutions across healthcare, fintech, and enterprise platforms.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="mailto:bellowajiuo@gmail.com" class="btn btn-secondary">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="6">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">Years Exp.</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="4">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">Companies</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="10">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">The Person <span class="highlight">Behind the Code</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>Software Engineer</strong> based in Lagos, Nigeria with deep expertise in
+            designing and delivering scalable backend systems using Java and the Spring ecosystem.
+            My career spans fintech, healthcare logistics, and enterprise ERP — giving me a broad
+            perspective on building software that actually matters.
+          </p>
+          <p>
+            At <strong>Bluechip Technologies</strong>, I currently lead the engineering of mission-critical
+            systems including the MTN PPMS platform and the BlueBridge E-Invoicing solution — a nationwide
+            compliance tool built for Nigeria's new tax regulations.
+          </p>
+          <p>
+            I'm passionate about microservice architecture, clean APIs, and systems that scale — and I believe
+            that great engineering is as much about empathy and collaboration as it is about code.
+          </p>
+          <div class="about-links">
+            <a href="mailto:bellowajiuo@gmail.com" class="info-item">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 8L10.89 13.26C11.2187 13.4793 11.6049 13.5963 12 13.5963C12.3951 13.5963 12.7813 13.4793 13.11 13.26L21 8M5 19H19C19.5304 19 20.0391 18.7893 20.4142 18.4142C20.7893 18.0391 21 17.5304 21 17V7C21 6.46957 20.7893 5.96086 20.4142 5.58579C20.0391 5.21071 19.5304 5 19 5H5C4.46957 5 3.96086 5.21071 3.58579 5.58579C3.21071 5.96086 3 6.46957 3 7V17C3 17.5304 3.21071 18.0391 3.58579 18.4142C3.96086 18.7893 4.46957 19 5 19Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              bellowajiuo@gmail.com
+            </a>
+            <a href="tel:+2349039156872" class="info-item">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92V19.92C22.0011 20.4853 21.7241 21.0169 21.2516 21.3588C20.7791 21.7008 20.1764 21.8158 19.61 21.67C16.4926 20.8902 13.6047 19.3459 11.19 17.19C8.9753 15.2156 7.17935 12.8316 6 10.19C3.99005 7.75891 2.89251 4.89742 2.29 1.89C2.14729 1.32663 2.26009 0.729459 2.59751 0.258255C2.93493 -0.212949 3.46121 -0.492213 4.03 -0.5H7.03C8.03 -0.5 8.88 0.24 9 1.23C9.12 2.22 9.35 3.19 9.69 4.12C9.97 4.88 9.78 5.73 9.2 6.28L7.91 7.57C9.01363 10.2622 11.2378 12.4864 13.93 13.59L15.22 12.3C15.77 11.72 16.62 11.53 17.38 11.81C18.31 12.15 19.28 12.38 20.27 12.5C21.27 12.62 22 13.48 22 14.49V16.92Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              +234 903 915 6872
+            </a>
+            <span class="info-item">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 22C16 18 20 14.4183 20 10C20 5.58172 16.4183 2 12 2C7.58172 2 4 5.58172 4 10C4 14.4183 8 18 12 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Lagos, Nigeria
+            </span>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-glow"></div>
+          <h3>Education</h3>
+          <div class="edu-item">
+            <div class="edu-icon">🎓</div>
+            <div>
+              <p class="edu-degree">B.Sc Computer Science</p>
+              <p class="edu-school">Ladoke Akintola University of Technology</p>
+              <p class="edu-grade">Second Class Upper — Ogbomosho, Oyo State</p>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <h3>Core Strengths</h3>
+          <ul class="strengths-list">
+            <li>
+              <span class="strength-icon">⚡</span>
+              Microservice Architecture Design
+            </li>
+            <li>
+              <span class="strength-icon">🔐</span>
+              Spring Security & OAuth2
+            </li>
+            <li>
+              <span class="strength-icon">📡</span>
+              Event-Driven Systems (Kafka, RabbitMQ)
+            </li>
+            <li>
+              <span class="strength-icon">🏗️</span>
+              System Design & Scalability
+            </li>
+            <li>
+              <span class="strength-icon">🚀</span>
+              API Integration & ERP Solutions
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">Technical <span class="highlight">Expertise</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">☕</div>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag level-expert">Java</span>
+            <span class="skill-tag level-expert">Spring Boot</span>
+            <span class="skill-tag level-expert">Spring Framework</span>
+            <span class="skill-tag level-expert">Spring Security</span>
+            <span class="skill-tag level-expert">OAuth2</span>
+            <span class="skill-tag level-advanced">Kotlin</span>
+            <span class="skill-tag level-advanced">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">☁️</div>
+          <h3>Cloud & DevOps</h3>
+          <div class="skill-tags">
+            <span class="skill-tag level-expert">Docker</span>
+            <span class="skill-tag level-advanced">Kubernetes</span>
+            <span class="skill-tag level-advanced">Azure</span>
+            <span class="skill-tag level-advanced">CI/Jenkins</span>
+            <span class="skill-tag level-advanced">Git / GitHub</span>
+            <span class="skill-tag level-advanced">GitLab</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">🏛️</div>
+          <h3>Architecture</h3>
+          <div class="skill-tags">
+            <span class="skill-tag level-expert">Microservices</span>
+            <span class="skill-tag level-expert">Spring Cloud Gateway</span>
+            <span class="skill-tag level-advanced">Feign Client</span>
+            <span class="skill-tag level-advanced">API Gateway</span>
+            <span class="skill-tag level-advanced">Event Sourcing</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">📨</div>
+          <h3>Messaging</h3>
+          <div class="skill-tags">
+            <span class="skill-tag level-expert">Kafka</span>
+            <span class="skill-tag level-expert">RabbitMQ</span>
+            <span class="skill-tag level-advanced">Redis Cache</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">🗄️</div>
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span class="skill-tag level-expert">PostgreSQL</span>
+            <span class="skill-tag level-expert">MySQL</span>
+            <span class="skill-tag level-advanced">MongoDB</span>
+            <span class="skill-tag level-advanced">Oracle DB</span>
+            <span class="skill-tag level-expert">Flyway</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">🧪</div>
+          <h3>Testing</h3>
+          <div class="skill-tags">
+            <span class="skill-tag level-expert">JUnit</span>
+            <span class="skill-tag level-expert">Unit Testing</span>
+            <span class="skill-tag level-advanced">Integration Testing</span>
+          </div>
+        </div>
+      </div>
+      <div class="skill-legend reveal">
+        <span><span class="legend-dot dot-expert"></span> Expert</span>
+        <span><span class="legend-dot dot-advanced"></span> Advanced</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EXPERIENCE ░░ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Experience</span>
+        <h2 class="section-title">Career <span class="highlight">Journey</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal" data-side="right">
+          <div class="timeline-marker current">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="job-title">Software Engineer</h3>
+                <p class="company-name">Bluechip Technologies Limited</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="date-badge current-badge">Jun 2025 — Present</span>
+                <span class="location-tag">Lagos, Nigeria</span>
+              </div>
+            </div>
+            <ul class="job-duties">
+              <li>Built PPMS for MTN Nigeria — secure PIN generation, value assignment, inventory management, blacklisting, voucher ordering and fulfillment for prepaid products.</li>
+              <li>Built BluBridge, a robust E-Invoice solution for the new Nigerian tax law (FIRS compliance) with seamless ERP system integrations.</li>
+            </ul>
+            <div class="job-stack">
+              <span>Java</span><span>Spring Boot</span><span>Microservices</span><span>RabbitMQ</span><span>Redis</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="left">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="job-title">Senior Associate Software Engineer</h3>
+                <p class="company-name">Techie Planet</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="date-badge">May 2023 — Apr 2025</span>
+                <span class="location-tag">Lagos, Nigeria</span>
+              </div>
+            </div>
+            <ul class="job-duties">
+              <li>Deployed and maintained OpenLMIS for NPHCDA in collaboration with the Clinton Health Access Initiative (CHAI), ensuring robust healthcare logistics management.</li>
+              <li>Designed scalable, high-performance solutions meeting client requirements for functionality and operational efficiency.</li>
+            </ul>
+            <div class="job-stack">
+              <span>Java</span><span>Spring Boot</span><span>OAuth2</span><span>Spring Cloud</span><span>Angular</span><span>Flyway</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="right">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="job-title">Backend Developer (Java)</h3>
+                <p class="company-name">Gitit Technology Limited</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="date-badge">Aug 2021 — Apr 2023</span>
+                <span class="location-tag">Abuja, Nigeria</span>
+              </div>
+            </div>
+            <ul class="job-duties">
+              <li>Engineered APIs for Authentication, Account Funding, Bill Payments, KYC, Secure Document Uploads, and AML-TM compliance via the Actimize Platform.</li>
+              <li>Integrated with core banking systems for In-App Transfers, Virtual Debit Cards, and Loans. Implemented transaction monitoring and money laundering detection.</li>
+              <li>Boosted team productivity by <strong>55%</strong> and drove <strong>30% business growth</strong> through performance improvements and compliance enhancements.</li>
+            </ul>
+            <div class="job-stack">
+              <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Feign Client</span><span>Redis</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="left">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="job-title">Backend Engineer (Java & Kotlin)</h3>
+                <p class="company-name">Flamong LLC</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="date-badge">Feb 2020 — May 2021</span>
+                <span class="location-tag">Lagos, Nigeria</span>
+              </div>
+            </div>
+            <ul class="job-duties">
+              <li>Established high-performance backend solutions using Java and Kotlin, focusing on code quality, optimization, and system efficiency.</li>
+              <li>Achieved <strong>65% improvement</strong> in system efficiency through rigorous code review and optimization.</li>
+              <li>Achieved a <strong>90% project delivery success rate</strong> collaborating with cross-functional teams.</li>
+            </ul>
+            <div class="job-stack">
+              <span>Java</span><span>Kotlin</span><span>Spring Boot</span><span>Microservices</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section id="projects" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Projects</span>
+        <h2 class="section-title">Featured <span class="highlight">Work</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal featured">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">📱</div>
+            <div class="project-links">
+              <span class="project-badge">Team Lead</span>
+            </div>
+          </div>
+          <h3>MTN PPMS</h3>
+          <p class="project-sub">Prepaid Product Management System — MTN Nigeria</p>
+          <p class="project-desc">
+            Designed the system architecture and led engineering of scalable microservices communication.
+            Built core modules: RBAC/User Management, Inventory, Order Management, Value Assignment, and Fulfillment.
+            Handles secure PIN generation and voucher lifecycle management at national scale.
+          </p>
+          <div class="project-tech">
+            <span>Java</span><span>Spring Boot</span><span>Spring Security</span>
+            <span>Spring Cloud</span><span>RabbitMQ</span><span>Redis</span><span>Oracle DB</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal featured">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">🧾</div>
+            <div class="project-links">
+              <a href="https://blubridge.bluechiptech.biz/" target="_blank" rel="noopener" class="project-link-btn">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M18 13V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V8C3 7.46957 3.21071 6.96086 3.58579 6.58579C3.96086 6.21071 4.46957 6 5 6H11M15 3H21M21 3V9M21 3L10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Live
+              </a>
+            </div>
+          </div>
+          <h3>BlueBridge E-Invoice</h3>
+          <p class="project-sub">E-Invoicing Solution for FIRS Compliance — Bluechip Technologies</p>
+          <p class="project-desc">
+            Led development of BlueBridge — a nationwide E-Invoicing solution for Nigeria's new tax law.
+            Enables seamless connectivity with multiple ERP systems, secure invoice validation,
+            fiscalization, and regulatory reporting for FIRS compliance.
+          </p>
+          <div class="project-tech">
+            <span>Java</span><span>Spring Boot</span><span>Microservices</span>
+            <span>REST APIs</span><span>PostgreSQL</span><span>Spring Security</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🏥</div>
+            <div class="project-links">
+              <a href="http://nglmis.nphcda.gov.ng/" target="_blank" rel="noopener" class="project-link-btn">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M18 13V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V8C3 7.46957 3.21071 6.96086 3.58579 6.58579C3.96086 6.21071 4.46957 6 5 6H11M15 3H21M21 3V9M21 3L10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Live
+              </a>
+            </div>
+          </div>
+          <h3>OpenLMIS Nigeria</h3>
+          <p class="project-sub">Health Supply Chain System — NPHCDA / CHAI</p>
+          <p class="project-desc">
+            Improved national health supply chains by developing scalable interoperability systems.
+            Enabled secure data exchange with OpenHIM, DHIS2, and EMID for inventory tracking.
+            Deployed and maintained for 50M+ beneficiaries across Nigeria.
+          </p>
+          <div class="project-tech">
+            <span>Java</span><span>Spring Boot</span><span>OAuth2</span>
+            <span>Spring Cloud</span><span>Angular</span><span>Flyway</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🏦</div>
+            <div class="project-links">
+              <a href="https://hasalmfb.com/" target="_blank" rel="noopener" class="project-link-btn">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M18 13V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V8C3 7.46957 3.21071 6.96086 3.58579 6.58579C3.96086 6.21071 4.46957 6 5 6H11M15 3H21M21 3V9M21 3L10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Live
+              </a>
+            </div>
+          </div>
+          <h3>Hasal MFB Loan System</h3>
+          <p class="project-sub">Mobile & Web Banking Platform — Gitit Technology</p>
+          <p class="project-desc">
+            Built Authentication, Account Funding, KYC, Bill Payments, AML-TM, and Loan Management.
+            Developed back-office systems for staff and user management — increased productivity by
+            <strong>40%</strong> and client satisfaction by <strong>30%</strong>.
+          </p>
+          <div class="project-tech">
+            <span>Java</span><span>Spring Boot</span><span>Spring Security</span>
+            <span>Feign Client</span><span>Redis</span><span>MySQL</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / Contact</span>
+        <h2 class="section-title">Let's Build <span class="highlight">Together</span></h2>
+        <p class="section-sub">Have a project in mind or want to discuss opportunities? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-icon">✉️</div>
+            <h4>Email</h4>
+            <a href="mailto:bellowajiuo@gmail.com">bellowajiuo@gmail.com</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h4>Phone</h4>
+            <a href="tel:+2349039156872">+234 903 915 6872</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h4>Location</h4>
+            <span>Lagos, Nigeria</span>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="john@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Project Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">{</span>WBO<span class="logo-bracket">}</span>
+        </div>
+        <p class="footer-copy">
+          © 2025 Wajiu Bello Olarewaju. Crafted with passion.
+        </p>
+        <div class="footer-links">
+          <a href="mailto:bellowajiuo@gmail.com">Email</a>
+          <a href="tel:+2349039156872">Phone</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
